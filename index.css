@@ -1,0 +1,12 @@
+h1{
+    font-size: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:white;
+    text-align: center;
+    margin: 200px auto;
+}  
+ body{
+        background: url(studio_lichtfang-milky-way-9859259_1280.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+ }
